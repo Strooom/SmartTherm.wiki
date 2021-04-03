@@ -15,4 +15,5 @@ Opamp U3A then amplifies the signal to 0-24 V, opamp U3B applies a low-pass filt
 ![opamp output.png](https://github.com/Strooom/SmartTherm/blob/master/docs/opamp%20A%20output.png)
 
 ![opamp output.png](https://github.com/Strooom/SmartTherm/blob/master/docs/opamp%20B%20output.png)
+
 Note: the noise on the signal is from the 24V supply I was using for test.
